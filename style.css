@@ -1,0 +1,145 @@
+/* *{
+    margin: 0;
+    padding: 0;
+    text-align: justify;
+    box-sizing: border-box;
+}
+
+
+
+#slide{
+    height: 65px;
+    width: auto;
+}
+
+.container{
+    height: 89vh;
+    display: grid;
+}
+
+footer{
+
+} */
+
+
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corpo da página */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #0f172a;
+    color: white;
+}
+
+/* Header */
+header {
+    background: #020617;
+    padding: 10px;
+}
+
+/* Área das imagens */
+#fotos {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+    padding: 10px;
+    justify-content: center;
+}
+
+/* Imagens */
+.slide {
+    height: 80px;
+    border-radius: 10px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+/* Efeito hover */
+.slide:hover {
+    transform: scale(1.1);
+    box-shadow: 0px 0px 10px #38bdf8;
+}
+
+/* Container principal */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    bottom: -15px;
+    height:100vh;
+    padding: 20px;
+}
+
+/* Aside (texto) */
+aside {
+    max-width: 800px;
+    background: #020617;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0px 0px 15px rgba(0,0,0,0.5);
+}
+
+/* Título */
+aside h1 {
+    margin-bottom: 15px;
+    color: #38bdf8;
+    text-align: center;
+}
+
+/* Parágrafos */
+aside p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+    text-align: justify;
+}
+/* 
+#github{
+    width: auto;
+    height: 45px;
+}
+
+/* Footer */
+/*  
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 40px;
+    background: #020617;
+} */
+
+footer {
+    background: #020617;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Link */
+footer a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Logo GitHub */
+#github {
+    height: 35px;
+    width: 35px;
+    border-radius: 50%;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+/* Efeito hover */
+#github:hover {
+    transform: scale(1.2);
+    box-shadow: 0px 0px 10px #38bdf8;
+}
